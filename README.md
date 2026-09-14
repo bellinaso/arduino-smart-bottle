@@ -1,6 +1,6 @@
-# 💧 Reservatório Inteligente
+# Reservatório Inteligente
 
-## 📖 Sobre o projeto
+## Sobre o projeto
 
 O **Reservatório Inteligente** foi a solução desenvolvida para o trabalho final da disciplina de **Internet das Coisas**, realizado durante o 2º ano do CTISM, em 2024.
 
